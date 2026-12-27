@@ -39,3 +39,4 @@ header img{cursor:pointer}
 @keyframes run{to{left:100%}}
 @keyframes step{0%{opacity:1}50%{opacity:0}}
 @media (prefers-reduced-motion:reduce){#hero.run{left:calc(50% - 30px);animation:none}#hero.run .a{animation:none}#hero.run .b{animation:none}}
+.contact{margin:1.5rem 0 0;padding:.6rem 1rem;background:var(--card);border-radius:.5rem;text-align:center}
